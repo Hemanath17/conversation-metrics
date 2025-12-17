@@ -1,0 +1,27 @@
+{
+  "description": "Configuration file for role-specific research articles",
+  "instructions": "Map each role to its corresponding research article PDF path or URL",
+  "format": {
+    "ABA Therapist": "path/to/aba_therapist_article.pdf",
+    "School Social Worker": "path/to/social_worker_article.pdf",
+    "Speech Pathologist": "path/to/speech_pathologist_article.pdf"
+  },
+  "example": {
+    "ABA Therapist": "articles/aba_therapy_research.pdf",
+    "School Social Worker": "articles/school_social_work_research.pdf",
+    "Speech Pathologist": "articles/speech_pathology_research.pdf"
+  },
+  "example_with_urls": {
+    "ABA Therapist": "https://example.com/articles/aba_research.pdf",
+    "School Social Worker": "https://example.com/articles/ssw_research.pdf",
+    "Speech Pathologist": "https://example.com/articles/speech_research.pdf"
+  },
+  "notes": [
+    "You can provide articles for one, two, or all three roles",
+    "If a role is missing, default rubrics will be used for that role",
+    "Articles can be local PDF files or URLs (will be downloaded)",
+    "Each role will be evaluated against its specific article",
+    "Rubrics will be dynamically extracted from each role's article"
+  ]
+}
+

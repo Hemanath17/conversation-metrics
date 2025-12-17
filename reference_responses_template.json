@@ -1,0 +1,31 @@
+{
+  "description": "Template for reference responses JSON file",
+  "instructions": "Map each conversation block to a list of reference response strings",
+  "format": {
+    "TESTING_ID|ROLE": ["reference response 1", "reference response 2", ...]
+  },
+  "example": {
+    "TESTING 1|ABA Therapist": [
+      "I hear you're feeling upset about what happened at school. Let's practice how you can respond next time.",
+      "That's a great plan! Remember, you can always count to three before responding.",
+      "You're doing really well. I'm proud of you for trying this new strategy."
+    ],
+    "TESTING 1|School Social Worker": [
+      "Your feelings are completely valid. It sounds like that was really tough for you.",
+      "You're not alone in this. We can work together to find someone at school who can support you.",
+      "Let's create a plan together. What would you like to try first?"
+    ],
+    "TESTING 1|Speech Pathologist": [
+      "One way you could respond is by saying: 'I need a break, please.'",
+      "Let's practice that phrase together. Would you like to try it now?",
+      "Great job expressing yourself! Keep practicing these communication strategies."
+    ]
+  },
+  "notes": [
+    "The number of reference responses should match the number of Avatar turns in each conversation block",
+    "If a conversation block has 5 Avatar turns, provide 5 reference responses",
+    "Reference responses should be ideal responses based on the research article",
+    "Leave empty array [] if no references available for a block"
+  ]
+}
+

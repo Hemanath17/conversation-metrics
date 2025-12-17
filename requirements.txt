@@ -1,0 +1,21 @@
+# Core dependencies
+pandas>=1.5.0
+python-docx>=0.8.11
+
+# NLP Evaluation Metrics
+bert-score>=0.3.13
+rouge-score>=0.1.2
+nltk>=3.8
+sentence-transformers>=2.2.0
+vaderSentiment>=3.3.2
+textstat>=0.7.3
+
+# Machine Learning & Text Processing
+scikit-learn>=1.2.0
+
+# PDF Processing
+pymupdf>=1.22.0
+
+# HTTP Requests
+requests>=2.28.0
+
